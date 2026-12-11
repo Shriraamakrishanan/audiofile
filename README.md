@@ -32,8 +32,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to play and control the audio file”.
-Developed by: AADHITHYAA L
-Registeration Number : 212224220003
+Developed by: Shri Raama Krishanan J
+Registeration Number : 212224220100
 */
 ```
 
